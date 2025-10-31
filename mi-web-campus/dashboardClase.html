@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase: Materia X - Campus ET36</title>
+    <link rel="icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="./dashboard.css">
+    <link rel="stylesheet" href="./dashboardClase.css"> 
+</head>
+<body>
+
+    <header class="top-header">
+        <span class="material-icons menu-toggle">menu</span>
+        <div class="header-logo">
+            <img src="imagenes/LogoEt36.png" alt="Campus ET36 Logo">
+            <span>Campus ET36</span>
+        </div>
+        <div class="user-profile">
+            <span id="userNameDisplay" class="user-name">Profesor García</span>
+            <div class="user-avatar"></div>
+        </div>
+    </header>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            </aside>
+
+        <main class="main-content">
+            
+            <section class="dashboard-section content-section active" id="vistaClaseProfesorSection">
+                
+                <div 
+                    class="clase-header-banner" 
+                    id="claseBanner"
+                    style="background-image: url('imagenes/banner_profesor_default.jpg'); background-color: #39FF14;"
+                >
+                    <h1 class="clase-titulo">Materia 1</h1>
+                    <p class="clase-descripcion">Descripcon Breve</p>
+                </div>
+
+                <div class="clase-toolbar">
+                    <button id="btnPublicarContenido" class="btn-primary">
+                        Publicar Tarea/Comunicado
+                    </button>
+                    </div>
+
+                <div class="clase-stream" id="claseStream">
+                    
+                    <div class="publicacion-card tarea-pendiente" data-tipo="tarea" data-id="123">
+                        <div class="publicacion-icono-wrapper">
+                            <span class="publicacion-icono" style="background-color: #008b8b;"></span>
+                        </div>
+                        <div class="publicacion-info">
+                            <h3 class="publicacion-titulo">Título Tarea</h3>
+                            <small class="publicacion-fecha">Fecha: 15/09</small>
+                            <span class="publicacion-tipo">Tarea</span>
+                        </div>
+                    </div>
+                    
+                    <div class="publicacion-card comunicado-simple" data-tipo="comunicado" data-id="456">
+                        <div class="publicacion-icono-wrapper">
+                            <span class="publicacion-icono" style="background-color: #e63946;"></span>
+                        </div>
+                        <div class="publicacion-info">
+                            <h3 class="publicacion-titulo">Aviso Importante: Receso</h3>
+                            <small class="publicacion-fecha">Publicado: 10/09</small>
+                            <span class="publicacion-tipo">Comunicado</span>
+                        </div>
+                    </div>
+
+                    </div>
+                
+            </section>
+            
+        </main>
+    </div>
+
+    <script src="./dashboard.js"></script>
+    <script>
+        document.getElementById('btnPublicarContenido').addEventListener('click', () => {
+            // Lógica de redirección o modal para el formulario de publicación
+            alert('Redirigiendo a Formulario de Publicación de Contenido...');
+            // window.location.href = 'formularioPublicacion.html?materiaId=XYZ'; 
+        });
+        
+        // Aquí iría la función JS para cargar las publicaciones de la clase.
+        // function cargarPublicaciones(materiaId) { ... }
+    </script>
+</body>
+</html>

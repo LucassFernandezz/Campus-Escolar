@@ -11,11 +11,11 @@ Rol: Profesor
 Código de Alumno: codigo_secreto_para_admin_profesor_directivo
 
 AlumnoPrueba:
-Nombre:rofesor  Lucas Fernandez
+Nombre:Lucas Fernandez
 Email: lucasfernandezet36@gmail.com
 Contraseña: estudianteprueba123
 Confirmar Contraseña: estudianteprueba123
 DNI (Sin puntos): 12312312
 Rol: estudiante
-Código de Alumno: 7777
+Código de Alumno: codigo_para_estudiantes
 
